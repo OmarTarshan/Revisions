@@ -530,51 +530,6 @@ body {
   border-color: var(--accent);
 }
 
-/* Credit Section */
-.credit-section {
-  margin-top: 28px;
-}
-
-.credit-card {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  background: var(--credit-soft);
-  border: 2px solid var(--credit);
-  border-radius: 14px;
-  box-shadow: var(--shadow-sm);
-  padding: 16px 20px;
-}
-
-.credit-icon-wrap {
-  width: 42px;
-  height: 42px;
-  border-radius: 11px;
-  background: var(--credit);
-  color: #ffffff;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-[data-theme="dark"] .credit-icon-wrap {
-  color: #0f172a;
-}
-
-.credit-title {
-  font-size: 0.84rem;
-  font-weight: 900;
-  color: var(--credit);
-  margin-bottom: 2px;
-}
-
-.credit-content p {
-  font-size: 0.92rem;
-  font-weight: 700;
-  color: var(--text);
-}
-
 .empty-card {
   padding: 28px 20px;
   text-align: center;
@@ -597,11 +552,11 @@ body {
   cursor: pointer;
 }
 
-/* Warm Minimal Footer */
+/* Clear Bold Footer */
 .site-footer {
   background: var(--surface);
   border-top: 2px solid var(--border);
-  padding: 16px 0;
+  padding: 22px 0;
   margin-top: auto;
 }
 
@@ -609,30 +564,38 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 14px;
   flex-wrap: wrap;
   text-align: center;
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--text-muted);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text);
 }
 
 .footer-dua {
+  font-size: 1.14rem;
+  font-weight: 900;
   color: var(--text);
+}
+
+.footer-dev {
+  font-size: 1.04rem;
   font-weight: 800;
+  color: var(--text);
 }
 
 .footer-sep {
-  opacity: 0.5;
+  opacity: 0.45;
+  font-size: 1.1rem;
 }
 
 .site-footer a {
   color: var(--text);
-  font-weight: 800;
+  font-weight: 900;
   text-decoration: underline;
   text-decoration-color: var(--web);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
+  text-decoration-thickness: 2.5px;
+  text-underline-offset: 5px;
 }
 
 .site-footer a:hover {
@@ -655,9 +618,5 @@ body {
   }
   .hero-body h1 {
     font-size: 1.36rem;
-  }
-  .credit-card {
-    flex-direction: column;
-    align-items: flex-start;
   }
 }

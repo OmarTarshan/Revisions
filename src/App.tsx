@@ -7,7 +7,6 @@ import {
   Cpu,
   Database,
   Globe,
-  Heart,
   Moon,
   Search,
   Sparkles,
@@ -16,7 +15,7 @@ import {
 } from 'lucide-react';
 import { COURSES, CourseItem } from './data/courses';
 
-const THEME_KEY = 'it_study_hub_theme_v1';
+const THEME_KEY = 'it_revisions_theme_v1';
 
 const COURSE_ICONS: Record<CourseItem['id'], typeof Cpu> = {
   electronics: Cpu,
@@ -83,9 +82,9 @@ export default function App() {
         <div className="container header-bar">
           <div className="brand-group">
             <span className="brand-pill" dir="ltr">
-              IT • HUB
+              REVISIONS
             </span>
-            <span className="brand-title">بوابة المراجعة الشاملة</span>
+            <span className="brand-title">منصة المراجعات</span>
           </div>
 
           <div className="header-actions">
@@ -130,9 +129,9 @@ export default function App() {
           <div className="hero-body">
             <div className="hero-kicker">
               <Sparkles size={14} />
-              <span dir="ltr">SEMESTER STUDY PORTAL • 4 COURSES</span>
+              <span dir="ltr">REVISIONS • 4 COURSES</span>
             </div>
-            <h1>كل منصات المراجعة والعملي في مكان واحد</h1>
+            <h1>منصة المراجعات — كل مواد الترم في مكان واحد</h1>
             <p>
               وصول سريع ومباشر لمواد الترم الأربعة: المحاضرات المشروحة، ملفات <bdi dir="ltr">PDF</bdi> وبنوك الأسئلة، بطاقات المراجعة، المحررات والمختبرات العملية، والامتحانات الشاملة.
             </p>
@@ -189,14 +188,14 @@ export default function App() {
           <div className="section-head">
             <div className="section-head-title">
               <BookOpen size={20} />
-              <h2>المواد الدراسية المتاحة</h2>
+              <h2>المواد الدراسية</h2>
             </div>
             <span className="section-sub">اضغط على أي مادة للانتقال مباشرة إلى منصتها</span>
           </div>
 
           {filteredCourses.length === 0 ? (
             <div className="neo-card empty-card">
-              <p>لم يتم العثور على مادة مطابقة لـ "{query}". جرّب البحث بكلمة مثل `SQL` أو `ASP.NET` أو `WinForms` أو `Logic`.</p>
+              <p>لم يتم العثور على مادة مطابقة لـ "{query}". جرّب البحث بكلمة مثل `SQL` أو `ASP.NET` أو `Windows Forms` أو `Logic`.</p>
               <button
                 type="button"
                 className="btn-reset"
@@ -269,29 +268,14 @@ export default function App() {
             </div>
           )}
         </section>
-
-        {/* Warm Credit Card for Eng. Mahmoud El-Ogly */}
-        <section className="credit-section" aria-label="شكر وتقدير">
-          <div className="credit-card">
-            <div className="credit-icon-wrap">
-              <Heart size={20} fill="currentColor" />
-            </div>
-            <div className="credit-content">
-              <div className="credit-title">شكر وتقدير خاص</div>
-              <p>
-                جزيل الشكر لـ <strong>م. محمود الأوچلي (<bdi dir="ltr">Eng. Mahmoud El-Ogly</bdi>)</strong> على مجهوده الرائع في إعداد وشرح سلسلة فيديوهات <bdi dir="ltr">ASP.NET Web Forms</bdi> لمقرر <bdi dir="ltr">IT 201</bdi>، جعل الله ذلك في ميزان حسناته.
-              </p>
-            </div>
-          </div>
-        </section>
       </main>
 
-      {/* Warm Minimal Footer */}
+      {/* Clear Bold Footer */}
       <footer className="site-footer">
         <div className="container footer-inner">
           <span className="footer-dua">دعواتكم 🤍</span>
           <span className="footer-sep" aria-hidden="true">•</span>
-          <p dir="ltr">
+          <p className="footer-dev" dir="ltr">
             © 2026 • Developed by{' '}
             <a
               href="https://omartarshan.github.io/Portfolio/"

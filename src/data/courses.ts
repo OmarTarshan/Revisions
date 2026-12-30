@@ -14,12 +14,12 @@ export const COURSES: CourseItem[] = [
   {
     id: 'electronics',
     code: 'PHYS 201',
-    titleAr: 'الإلكترونيات الرقمية',
+    titleAr: 'إلكترونيات رقمية',
     titleEn: 'Digital Electronics',
     url: 'https://omartarshan.github.io/Electronics/',
     themeClass: 'course-electronics',
     summary:
-      'مرجع منظم للمحاضرات السبع من أنظمة العد والبوابات المنطقية والجبر البولياني حتى الترانزستور والدوائر المتكاملة والتوافقية.',
+      'المحاضرات السبع كاملة من أنظمة العد والبوابات المنطقية والجبر البولياني لحد الترانزستور والدوائر المتكاملة والتوافقية.',
     highlights: [
       '7 محاضرات مشروحة مع عارض PDF مدمج',
       'ملخصات سريعة + بنك أسئلة (محلول وغير محلول)',
@@ -40,14 +40,14 @@ export const COURSES: CourseItem[] = [
   {
     id: 'winforms',
     code: 'IT 202',
-    titleAr: 'برمجة النوافذ بلغة C#',
-    titleEn: 'C# Windows Forms',
+    titleAr: 'ويندوز فورم',
+    titleEn: 'Windows Forms',
     url: 'https://omartarshan.github.io/Windows-Form/',
     themeClass: 'course-winforms',
     summary:
-      'شرح عملي لـ 21 أداة من الفصل الخامس حتى الثامن مع معاينة حية للأدوات وتحديات كتابة كود C# بتصحيح ذكي واختبارات شاملة.',
+      'شرح عملي لـ 21 أداة من الفصل الخامس للثامن مع معاينة حية وتحديات كتابة كود C# بتصحيح ذكي واختبارات شاملة.',
     highlights: [
-      '21 أداة WinForms (Properties, Events, Methods)',
+      '21 أداة Windows Forms (Properties, Events, Methods)',
       'تحديات كتابة كود C# عملية بتصحيح مرن',
       'بطاقات مراجعة + محفوظات قبل الامتحان',
       'اختبارات تدريبية + امتحانان شاملان بتايمر'
@@ -66,12 +66,12 @@ export const COURSES: CourseItem[] = [
   {
     id: 'database',
     code: 'IT 205',
-    titleAr: 'قواعد البيانات و SQL Server',
-    titleEn: 'Database Systems & SQL',
+    titleAr: 'قواعد البيانات (داتابيز)',
+    titleEn: 'Database & SQL',
     url: 'https://omartarshan.github.io/DataBase/',
     themeClass: 'course-database',
     summary:
-      'مراجعة شاملة لمفاهيم DBMS ومخططات ERD وقواعد Mapping السبع وأوامر DDL/DML وSELECT وGROUP BY مع مختبر SQL تفاعلي.',
+      'مراجعة كاملة للنظري و ERD وقواعد Mapping السبع وأوامر DDL/DML و SELECT و GROUP BY مع مختبر SQL عملي.',
     highlights: [
       'النظري و ERD + قواعد Mapping السبع',
       'مختبر SQL عملي لتنفيذ الاستعلامات وتصحيحها',
@@ -92,12 +92,12 @@ export const COURSES: CourseItem[] = [
   {
     id: 'web',
     code: 'IT 201',
-    titleAr: 'تطوير الويب (HTML, CSS & ASP.NET)',
-    titleEn: 'Web Development',
+    titleAr: 'مراجعة الويب',
+    titleEn: 'Web (HTML, CSS & ASP.NET)',
     url: 'https://omartarshan.github.io/Web/',
     themeClass: 'course-web',
     summary:
-      'ملخصات HTML5 و CSS3 ودمج المكونات، مع محرر HTML+CSS مباشر بتصحيح ذكي، و10 فيديوهات ASP.NET مضمّنة مع ملفات PDF.',
+      'ملخصات HTML و CSS ودمج المكونات، مع محرر كود مباشر بتصحيح ذكي، و10 فيديوهات ASP.NET مضمّنة مع ملفات PDF.',
     highlights: [
       'HTML5 & DOM + CSS3 & Box Model + Integration',
       'محرر HTML + CSS مباشر (منفصل أو ملف واحد)',
