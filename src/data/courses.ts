@@ -14,7 +14,7 @@ export const COURSES: CourseItem[] = [
   {
     id: 'electronics',
     code: 'PHYS 201',
-    titleAr: 'إلكترونيات رقمية',
+    titleAr: 'Electronics',
     titleEn: 'Digital Electronics',
     url: 'https://omartarshan.github.io/Electronics/',
     themeClass: 'course-electronics',
@@ -40,8 +40,8 @@ export const COURSES: CourseItem[] = [
   {
     id: 'winforms',
     code: 'IT 202',
-    titleAr: 'ويندوز فورم',
-    titleEn: 'Windows Forms',
+    titleAr: 'Windows Forms',
+    titleEn: 'C# Windows Forms',
     url: 'https://omartarshan.github.io/Windows-Form/',
     themeClass: 'course-winforms',
     summary:
@@ -66,7 +66,7 @@ export const COURSES: CourseItem[] = [
   {
     id: 'database',
     code: 'IT 205',
-    titleAr: 'قواعد البيانات (داتابيز)',
+    titleAr: 'Database',
     titleEn: 'Database & SQL',
     url: 'https://omartarshan.github.io/DataBase/',
     themeClass: 'course-database',
@@ -75,7 +75,7 @@ export const COURSES: CourseItem[] = [
     highlights: [
       'النظري و ERD + قواعد Mapping السبع',
       'مختبر SQL عملي لتنفيذ الاستعلامات وتصحيحها',
-      'امتحان الميدتيرم (PDF محلول وغير محلول)',
+      'كويز تدريبي (PDF محلول وغير محلول)',
       'قاموس مصطلحات + بطاقات + امتحانات شاملة'
     ],
     topics: [
@@ -86,14 +86,14 @@ export const COURSES: CourseItem[] = [
       'SELECT / WHERE',
       'GROUP BY / HAVING',
       'SQL Practice Lab',
-      'Midterm PDF'
+      'Practice Quiz PDF'
     ]
   },
   {
     id: 'web',
     code: 'IT 201',
-    titleAr: 'مراجعة الويب',
-    titleEn: 'Web (HTML, CSS & ASP.NET)',
+    titleAr: 'Web',
+    titleEn: 'HTML, CSS & ASP.NET',
     url: 'https://omartarshan.github.io/Web/',
     themeClass: 'course-web',
     summary:
