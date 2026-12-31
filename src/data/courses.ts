@@ -45,10 +45,10 @@ export const COURSES: CourseItem[] = [
     url: 'https://omartarshan.github.io/Windows-Form/',
     themeClass: 'course-winforms',
     summary:
-      'شرح عملي لـ 21 أداة من الفصل الخامس للثامن مع معاينة حية وتحديات كتابة كود C# بتصحيح ذكي واختبارات شاملة.',
+      'شرح عملي لـ 21 أداة من الفصل الخامس للثامن مع معاينة حية وتحديات كتابة كود C# واختبارات شاملة.',
     highlights: [
       '21 أداة Windows Forms (Properties, Events, Methods)',
-      'تحديات كتابة كود C# عملية بتصحيح مرن',
+      'تحديات كتابة كود C# عملية مع معاينة فورية',
       'بطاقات مراجعة + محفوظات قبل الامتحان',
       'اختبارات تدريبية + امتحانان شاملان بتايمر'
     ],
@@ -97,12 +97,12 @@ export const COURSES: CourseItem[] = [
     url: 'https://omartarshan.github.io/Web/',
     themeClass: 'course-web',
     summary:
-      'ملخصات HTML و CSS ودمج المكونات، مع محرر كود مباشر بتصحيح ذكي، و10 فيديوهات ASP.NET مضمّنة مع ملفات PDF.',
+      'ملخصات HTML و CSS ودمج المكونات، مع محرر كود مباشر، و10 فيديوهات ASP.NET مضمّنة مع ملفات PDF.',
     highlights: [
       'HTML5 & DOM + CSS3 & Box Model + Integration',
       'محرر HTML + CSS مباشر (منفصل أو ملف واحد)',
       '10 فيديوهات ASP.NET مضمّنة + 8 ملفات PDF للعرض والتحميل',
-      'بطاقات ثلاثية الأبعاد + اختبارات وامتحان شامل'
+      'بطاقات مراجعة + اختبارات وامتحان شامل'
     ],
     topics: [
       'HTML5 & Forms',
