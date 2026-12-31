@@ -45,21 +45,21 @@ export const COURSES: CourseItem[] = [
     url: 'https://omartarshan.github.io/Windows-Form/',
     themeClass: 'course-winforms',
     summary:
-      'شرح عملي لـ 21 أداة من الفصل الخامس للثامن مع معاينة حية وتحديات كتابة كود C# واختبارات شاملة.',
+      'شرح عملي لـ 25 أداة ومفهوم من الفصل الخامس للتاسع (بما في ذلك قواعد البيانات و Entity Framework) مع معاينة حية وتحديات كود C# واختبارات شاملة.',
     highlights: [
-      '21 أداة Windows Forms (Properties, Events, Methods)',
+      '25 أداة ومفهوم Windows Forms (Properties, Events, Methods, EF CRUD)',
       'تحديات كتابة كود C# عملية مع معاينة فورية',
       'بطاقات مراجعة + محفوظات قبل الامتحان',
       'اختبارات تدريبية + امتحانان شاملان بتايمر'
     ],
     topics: [
-      'Chapter 5-8',
+      'Chapter 5-9',
       'TextBox / Button',
       'CheckBox / RadioButton',
       'ListBox / ComboBox',
       'Timer / ProgressBar',
       'OpenFileDialog',
-      'PictureBox',
+      'DataGridView / EF',
       'C# Coding Lab'
     ]
   },
